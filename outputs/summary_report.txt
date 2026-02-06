@@ -1,0 +1,38 @@
+LOG INSIGHTS REPORT
+============================================================
+Total entries: 29
+Time range: 2026-02-06 08:01:12  →  2026-02-06 11:04:08
+
+Counts by level:
+  - INFO: 15
+  - ERROR: 11
+  - WARN: 3
+
+Error count: 11
+Error rate: 37.93%
+Peak hour (most logs): 10:00
+
+Top services by errors:
+  - checkout: 3
+  - inventory: 3
+  - auth: 3
+  - search: 2
+
+Top error messages:
+  - PAYMENT_FAILED: 2
+  - STOCK_SERVICE_TIMEOUT: 2
+  - INVALID_PASSWORD: 2
+  - SEARCH_BACKEND_ERROR: 2
+  - STOCK_NOT_FOUND: 1
+  - PAYMENT_PROVIDER_DOWN: 1
+  - TOKEN_EXPIRED: 1
+
+Top status codes:
+  - 200: 16
+  - 401: 3
+  - 429: 2
+  - 402: 2
+  - 504: 2
+  - 500: 2
+  - 404: 1
+  - 503: 1
